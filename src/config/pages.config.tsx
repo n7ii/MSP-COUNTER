@@ -22,6 +22,7 @@ import {
 	LuUndo2,
 	LuMessageSquare,
 	LuGlobe,
+	LuSmartphone,
 } from 'react-icons/lu';
 import { HiMiniUserGroup } from 'react-icons/hi2';
 
@@ -265,6 +266,22 @@ export const appPages = {
 				id: 'volteyPage',
 				to: '/report/voltey',
 				text: 'ລາຍງານ Voltey',
+				icon: <LuGlobe size='24' className='text-gray-400' />,
+				roles: ['ADMIN', 'ROOT', 'STAFF', 'MARKETING', 'RECONSILE'],
+			},
+		},
+	},
+	topupPages: {
+		id: 'topupPage',
+		to: '/topup',
+		text: 'Topup',
+		icon: <LuSmartphone size='24' className='text-gray-400' />,
+		roles: ['ADMIN', 'ROOT', 'STAFF', 'MARKETING', 'RECONSILE'],
+		subPages: {
+			volteyMaster: {
+				id: 'volteyMasterPage',
+				to: '/topup/voltey-master',
+				text: 'Voltey Master',
 				icon: <LuGlobe size='24' className='text-gray-400' />,
 				roles: ['ADMIN', 'ROOT', 'STAFF', 'MARKETING', 'RECONSILE'],
 			},

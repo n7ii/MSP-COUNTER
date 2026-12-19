@@ -35,6 +35,7 @@ const EdlReportPage = lazy(() => import('@/pages/reports/edl/edlReportPage.tsx')
 const EasyTaxReportPage = lazy(() => import('@/pages/reports/easyTax/easyTaxReportPage.tsx'));
 const SmsReportPage = lazy(() => import('@/pages/reports/sms/smsReportPage.tsx'));
 const VolteyReportPage = lazy(() => import('@/pages/reports/voltey/volteyReportPage.tsx'));
+const VolteyMasterPage = lazy(() => import('@/pages/topup/volteyMaster/volteyMasterPage.tsx'));
 const CustomerDetailPage = lazy(
 	() => import('@/pages/customer/management/pages/customerDetailPage.tsx'),
 );
@@ -257,6 +258,18 @@ const contentRoutes: any[] = [
 		element: <VolteyReportPage />,
 		allowedRoles: ['ROOT', 'ADMIN', 'STAFF', 'MARKETING', 'RECONSILE', 'TELLER'],
 	},
+
+	/**
+	 * TOPUP::BEGIN
+	 */
+	{
+		path: `${appPages.topupPages.subPages.volteyMaster.to}`,
+		element: <VolteyMasterPage />,
+		allowedRoles: ['ROOT', 'ADMIN', 'STAFF', 'MARKETING', 'RECONSILE'],
+	},
+	/**
+	 * TOPUP::END
+	 */
 
 	/**
 	 * LOG::BEGIN

@@ -17,6 +17,7 @@ import apisManagementApiSlice from '@/pages/apisManagement/redux/apisApiSlice.ts
 import revertApiSlice from '@/pages/revert/redux/queries/revertApiSlice.ts';
 import volteyApiSlice from '@/pages/reports/redux/queries/volteyApiSlice.ts';
 import payReportApiSlice from '@/pages/reports/redux/queries/payReportApiSlice.ts';
+import citsApiSlice from '@/pages/topup/redux/queries/citsApiSlice.ts';
 
 export const store = configureStore({
 	reducer: {
@@ -37,6 +38,7 @@ export const store = configureStore({
 		[revertApiSlice.reducerPath]: revertApiSlice.reducer,
 		[volteyApiSlice.reducerPath]: volteyApiSlice.reducer,
 		[payReportApiSlice.reducerPath]: payReportApiSlice.reducer,
+		[citsApiSlice.reducerPath]: citsApiSlice.reducer,
 	},
 	middleware: (getDefaultMiddleware) =>
 		getDefaultMiddleware()
@@ -55,7 +57,8 @@ export const store = configureStore({
 			.concat(apisManagementApiSlice.middleware)
 			.concat(revertApiSlice.middleware)
 			.concat(volteyApiSlice.middleware)
-			.concat(payReportApiSlice.middleware),
+			.concat(payReportApiSlice.middleware)
+			.concat(citsApiSlice.middleware),
 });
 
 setupListeners(store.dispatch);

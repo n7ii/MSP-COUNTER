@@ -153,7 +153,7 @@ const LoginPage = () => {
 
 							{/* Title */}
 							<h1 className='mb-4 text-3xl font-semibold text-zinc-700'>
-								MSP WALLET
+								{import.meta.env.VITE_APP_NAME || 'MSP WALLET'}
 							</h1>
 						</div>
 						<AuthTabSwitcher />

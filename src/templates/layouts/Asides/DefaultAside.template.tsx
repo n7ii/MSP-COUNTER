@@ -168,6 +168,19 @@ const DefaultAsideTemplate = () => {
 							</NavCollapse>
 						)}
 
+					{hasAccess(userRole, appPages.topupPages.roles) &&
+						hasAccessToSubPages(appPages.topupPages.subPages) && (
+							<NavCollapse
+								text={appPages.topupPages.text}
+								to={appPages.topupPages.to}
+								icon={appPages.topupPages.icon}>
+								{hasAccess(
+									userRole,
+									appPages.topupPages.subPages.volteyMaster.roles,
+								) && <NavItem {...appPages.topupPages.subPages.volteyMaster} />}
+							</NavCollapse>
+						)}
+
 					{hasAccess(userRole, appPages.logPages.roles) &&
 						hasAccessToSubPages(appPages.logPages.subPages) && (
 							<NavCollapse
