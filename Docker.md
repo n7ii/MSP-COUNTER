@@ -22,6 +22,11 @@ OLD - PROD .50
 docker build --platform linux/amd64 -t apb.registry-img.com/app/msp-counter:v1.0.54.3 .
 docker push apb.registry-img.com/app/msp-counter:v1.0.54.3
 
+###### PROD - NEW
+OLD - PROD .50
+docker build --platform linux/amd64 -t apb.registry-img.com/app/msp-counter:v1.0.54.3.1 .
+docker push apb.registry-img.com/app/msp-counter:v1.0.54.3.1
+
 # UAT
 docker build --platform linux/amd64 -t apb.registry-img.com/app-uat/msp-counter:v1.0.55.2 .
 docker push apb.registry-img.com/app-uat/msp-counter:v1.0.55.2
